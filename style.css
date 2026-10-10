@@ -508,6 +508,147 @@ font-size: 12px;
 .ub p{
   font-size: 12.5px;
 }
-@media screen {
-  
+@media screen and (max-width: 1100px) {
+  main {
+    max-width: 100%;
+  }
+
+  .content-left {
+    flex: 0 0 200px;
+  }
+
+  .content-middle {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+  }
+
+  .content-right {
+    display: none;
+  }
+
+  .lary,
+  .mum {
+    box-sizing: border-box;
+    width: calc(100% - 60px);
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .content-left {
+    position: fixed;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 60px;
+    padding: 4px 8px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 0;
+    background-color: white;
+    border-top: 1px solid #cfd9de;
+  }
+
+  .content-left > div:not(.icon):not(.bot):not(.x),
+  .content-left > .x,
+  .content-left > .u {
+    display: none;
+  }
+
+  .icon,
+  .bot {
+    width: auto;
+    justify-content: center;
+  }
+
+  .icon .h,
+  .bot .h {
+    display: none;
+  }
+
+  .icon:hover,
+  .bot:hover {
+    padding: 8px;
+  }
+
+  .content-middle {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 100vh;
+    padding-bottom: 70px;
+    overflow-y: visible;
+  }
+
+  .cup {
+    z-index: 1;
+  }
+
+  .lary,
+  .mum {
+    width: calc(100% - 60px);
+    margin-right: 10px;
+    margin-left: 50px;
+  }
+
+  .luk {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+  }
+
+  .yop {
+    gap: 8px;
+    padding-right: 10px;
+  }
+
+  .gin,
+  .grey {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .hi {
+    overflow-wrap: anywhere;
+  }
+
+  .jog {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .jog::placeholder {
+    font-size: 18px;
+  }
+
+  .coach {
+    padding-left: 10px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .lary,
+  .mum {
+    width: calc(100% - 50px);
+    margin-left: 40px;
+  }
+
+  .clark,
+  .blop {
+    padding-left: 40px;
+    padding-right: 10px;
+  }
+
+  .yop {
+    padding-left: 40px;
+  }
+
+  .mum,
+  .yop {
+    font-size: 12px;
+  }
 }
